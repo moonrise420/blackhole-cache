@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+**Fixed**
+- The message that PowerGrid is missing comes in the player's language (it was English in every language).
+
 ## 1.0.1
 **Fixed**
 - The automatic far version of the model is switched off, so the cache keeps its full detail at any distance.

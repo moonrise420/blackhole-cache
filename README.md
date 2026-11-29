@@ -7,7 +7,7 @@ The Black Hole Cache is a contained singularity for PowerGrid. In the game's men
 ## Install
 **Steam Workshop (easiest):** subscribe [there](https://steamcommunity.com/sharedfiles/filedetails/?id=3840678750).
 
-**By hand:** download `blackhole_cache-1.0.1.zip` from [Releases](../../releases/latest) and unpack it into
+**By hand:** download `blackhole_cache-1.0.2.zip` from [Releases](../../releases/latest) and unpack it into
 `garrysmod/addons/` (you get the folder `garrysmod/addons/blackhole_cache`).
 
 ## Bugs, problems and wishes
